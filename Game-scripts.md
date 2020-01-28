@@ -16,7 +16,11 @@ end
 ```
 
 ## res/scripts/your_script.lua
-This file will contain the functionality of your game script. It can be referenced by other scripts because it is in the scripts folder.
+This file will contain the functionality of your game script. It can be referenced by other scripts because it is in the scripts folder. If you don't need to process an event, you can just omit them. Probably there are more events but these are the most interesting ones so at present I will focus on them.
+
+There are no separate functions for each event. This means that you will have to filter by event `id` and/or `name`. The events are documented here:
+* [[Game events]]
+* [[GUI events]]
 
 ```lua
 -- Manager object
