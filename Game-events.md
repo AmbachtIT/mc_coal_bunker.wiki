@@ -13,7 +13,7 @@ This subsystem seems to handle construction planning.
 ### saveevent
 This event occurs every tick when dragging for construction purposes. The param looks like this:
 
-``` json
+```
 { 
   timeLastProposal: 69.6, 
   active: true, 
