@@ -4,4 +4,12 @@ Entities are game objects that can be interacted with. Examples of entities are 
 ## Entity types
 * [[ANIMAL]]
 * [[ASSET_GROUP]]
+* [[BASE_NODE]]
+* [[BASE_EDGE]]
+* [[CONSTRUCTION]]
+* [[SIM_BUILDING]]
+* [[SIM_PERSON]]
+* [[TOWN]]
+* [[TOWN_BUILDING]]
+
 
