@@ -18,17 +18,41 @@ Upgrades track (or something else?)
   * `{ productionLevel = 0, inputEnabled = 0 }`
 
 ## Entities
-### getWorld(?)
-Presumably gets the world entity?
+### getDepots()
+returns the ids of all the depots
+
+### getEntities(zone, parms)
+returns the ids of all the entities in the specified zone
+* `zone`: `{ pos = params.pos_virginiaCity, radius = 200 }`
+* `parms`: 
+  * `{ type = "CONSTRUCTION" }`
+  * `{ type = "STATION" }`
+  * `{ type = "STATION_GROUP" }`
+  * `{ type = "VEHICLE" }`
+  * `{ type = "VEHICLE_DEPOT" }`
+  * `{ type = "CONSTRUCTION" }`
+
+### getLines(parms)
+returns the ids of all the lines
+
+* `parms`: Filters the lines (optional)
+  * `{ stationGroup = stations[j] }`
 
 ### getEntity(id)
 Returns the entity with the specified id
+
+### getStations(filter)
+returns the ids of all the towns
+* `filter` (optional): `{ town = town, carrier = "ROAD" }`
 
 ### getTowns()
 returns the ids of all the towns
 
 ### getVehicles()
 returns the ids of all the vehicles
+
+### getWorld(?)
+Presumably gets the world entity?
 
 ## Network
 ### findPath(entityId1, entityId2)
@@ -76,11 +100,9 @@ getIndustryProduction	function: 000002366C086B60
 getTownReachability	function: 000002366C0862E0
 getTownTrafficRating	function: 000002366C086360
 getTownEmission	function: 000002366C086C60
-
 setGameSpeed	function: 000002366C0859A0
 setTownCapacities	function: 000002366C086DE0
 getPlayer	function: 000002366C085D60
-buildConstruction	function: 000002366C0858A0
 getHeight	function: 000002366C085BA0
 getMillisPerDay	function: 000002366C086E20
 getBuildingTypes	function: 000002366C0860E0
@@ -96,14 +118,11 @@ setMissionState	function: 000002366C086FA0
 setMinimumLoan	function: 000002366C086AE0
 getName	function: 000002366C0856E0
 startEvent	function: 000002366C0866A0
-getLines	function: 000002366C085B20
 getTownCapacities	function: 000002366C086960
 getDestinationDataPerson	function: 000002366C086EA0
 setBulldozeable	function: 000002366C085B60
 getPlayerJournal	function: 000002366C085DA0
 setTownDevelopmentActive	function: 000002366C0855A0
-getDepots	function: 000002366C0855E0
-getVehicles	function: 000002366C085D20
 book	function: 000002366C085EA0
 setBuildInPauseModeAllowed	function: 000002366C086460
 getCargoType	function: 000002366C085360
