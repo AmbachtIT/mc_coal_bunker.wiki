@@ -7,8 +7,11 @@ Entities are game objects that can be interacted with. Examples of entities are 
 * [[BASE_NODE]]
 * [[BASE_EDGE]]
 * [[CONSTRUCTION]]
+* [[VEHICLE_DEPOT]]
 * [[SIM_BUILDING]]
 * [[SIM_PERSON]]
+* [[STATION]]
+* [[STATION_GROUP]]
 * [[TOWN]]
 * [[TOWN_BUILDING]]
 
