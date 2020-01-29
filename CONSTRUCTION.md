@@ -58,6 +58,7 @@
 ```
 
 ## Commercial town building
+```lua
 {
     particleSystems = {
         1 = 21362,
@@ -164,3 +165,4 @@
     simBuildings = {
     },
 }
+```
